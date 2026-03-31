@@ -36,7 +36,7 @@
         "lint-staged": "^15.2.10",
         "npm-run-all2": "^7.0.1",
         "prettier": "^3.3.3",
-        "textlint": "^14.2.1",
+        "textlint": "^14.8.4",
         "textlint-plugin-html": "^1.0.1",
         "textlint-plugin-jsx": "^1.2.0",
         "textlint-rule-common-misspellings": "^1.0.1",
