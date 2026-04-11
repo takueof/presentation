@@ -1,6 +1,1 @@
-.editorconfig
-.gitignore
-.husky
-.nvmrc
-.prettierignore
-.textlintignore
+package-lock.json
